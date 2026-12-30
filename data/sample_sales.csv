@@ -1,0 +1,16 @@
+order_id,order_date,product,category,region,quantity,unit_price
+O-1001,2025-01-03,Canvas Tote,Accessories,West,2,18.50
+O-1001,2025-01-03,Steel Bottle,Accessories,West,1,24.00
+O-1002,2025-01-09,Desk Lamp,Home,East,1,42.00
+O-1003,2025-01-15,Notebook Set,Stationery,North,3,12.00
+O-1004,2025-01-22,Wireless Mouse,Electronics,South,1,35.00
+O-1005,2025-02-02,Canvas Tote,Accessories,East,1,18.50
+O-1005,2025-02-02,Notebook Set,Stationery,East,2,12.00
+O-1006,2025-02-11,Desk Lamp,Home,West,2,42.00
+O-1007,2025-02-17,Wireless Mouse,Electronics,North,2,35.00
+O-1008,2025-02-25,Steel Bottle,Accessories,South,3,24.00
+O-1009,2025-03-04,Notebook Set,Stationery,West,1,12.00
+O-1009,2025-03-04,Canvas Tote,Accessories,West,1,18.50
+O-1010,2025-03-12,Desk Lamp,Home,North,1,42.00
+O-1011,2025-03-19,Wireless Mouse,Electronics,East,1,35.00
+O-1012,2025-03-27,Steel Bottle,Accessories,South,2,24.00
