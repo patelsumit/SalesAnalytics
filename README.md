@@ -47,6 +47,14 @@ local URL printed in the terminal (usually `http://localhost:8501`).
 The SQLite database is recreated from the input CSV on each run. The Tableau
 directory receives `sales_by_month.csv` and `sales_by_category.csv`.
 
+## Dashboard screenshots
+
+The screenshots below use the included sample dataset.
+
+![Dashboard overview showing sales metrics and charts](docs/images/dashboard-overview.png)
+
+![Order value statistics and Tableau CSV downloads](docs/images/dashboard-statistics-and-exports.png)
+
 ## Tableau
 
 In Tableau, choose **Connect → Text file** and open either CSV in
